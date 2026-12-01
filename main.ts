@@ -1,10 +1,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "I've been holding my breath underwater for thirty years and you never once asked how I'm doing.";
+  "I just spun at 1400 RPM for forty-five minutes and you're calling me dramatic when I beep three times?";
 
-// The entry is a single fixed line: the program takes no input and makes
-// no network calls, so the output can never drift from the chosen joke.
+// The entry is a single fixed line (102 chars): the washer snaps back at
+// being called dramatic after a 1400 RPM spin and its triple beep. The
+// program takes no input and makes no network calls, so the output can
+// never drift from the chosen joke.
 
 function main(): void {
   if (LINE.length < 1 || LINE.length > 280) {
